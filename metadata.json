@@ -1,0 +1,5 @@
+{
+  "name": "PageWeaver",
+  "description": "An application to capture, consolidate, and edit information from multiple sources into a single, editable document. Users can snip regions from various images, arrange them on a canvas, add annotations, and export the final result.",
+  "requestFramePermissions": []
+}
